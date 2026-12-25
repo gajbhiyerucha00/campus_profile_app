@@ -3,11 +3,11 @@ import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
 import 'screens/login_screen.dart';
 
-void main() async {
+void main() async {    // INITIALIZING FIREBASE
   WidgetsFlutterBinding.ensureInitialized();
 
-  await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
+  await Firebase.initializeApp(   // connects app to firebase
+    options: DefaultFirebaseOptions.currentPlatform,  // SELECTS PLATForm
   );
 
   runApp(const CampusProfileApp());
@@ -21,7 +21,7 @@ class CampusProfileApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: "Campus Profile",
-      theme: ThemeData(
+      theme: ThemeData(   // look of your entire app
         primarySwatch: Colors.indigo,
         scaffoldBackgroundColor: const Color(0xFFF4F6FB),
         elevatedButtonTheme: ElevatedButtonThemeData(
