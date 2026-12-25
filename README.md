@@ -1,17 +1,35 @@
-# campus_profile_app
+CampusProfile (Android App)
 
-A new Flutter project.
+A student profile system for VIT, built with Flutter. Students maintain their profiles, and faculty search and view them. The app shares a Cloud Firestore backend with the CampusProfile website.
 
-## Getting Started
+Features
 
-This project is a starting point for a Flutter application.
+Sign-up and login
 
-A few resources to get you started if this is your first Flutter project:
+6-digit OTP email verification (5-minute expiry, single use, 60-second resend cooldown)
+Restricted to @vit.edu email addresses
+Login with email or PRN
+Validation for PRN, mobile number and password, with duplicate PRN and mobile checks
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Student dashboard
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Editable sections for certifications, hackathons, sports, skills, career interests and medical information
+Profile completion score based on 10 criteria
+
+Faculty dashboard
+
+Search across 10+ attributes such as skills, certifications and blood type
+Filters for 7 departments and 4 academic years
+Full student profile view
+Tech stack
+
+Flutter, Dart, Firebase Authentication, Cloud Firestore, EmailJS REST API
+
+Run locally
+bash
+git clone https://github.com/gajbhiyerucha00/campus_profile_app.git
+cd campus_profile_app
+flutter pub get
+flutter run
+
+To use your own backend, configure your Firebase project with flutterfire configure and update the EmailJS settings.
